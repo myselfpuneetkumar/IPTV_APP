@@ -777,6 +777,72 @@
       "name": "NH Bollyflix",
       "link": "https://d1bnb20pevkrom.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-8xs28buuqfw19/BollyFlix_IN.m3u8?ads.ads_cdn=cf&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.cdn=cf&ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.service_id=IN46000140Q&ads.ssai_vendor=SSSLIVE&pb_type=pb-8xs28buuqfw19_cloudfront",
       "id": "psgnMDQhfcM"
+    },
+    {
+      "name": "Zee action",
+      "link": "https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w.m3u8",
+      "id": "oZ4N-pXfpQA"
+    },
+    {
+      "name": "Sony Max SD",
+      "category": "Movies",
+      "type": "Paid",
+      "link": "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8",
+      "id": "7h3LqiEDwkk"
+    },
+    {
+      "name": "Sony Entertainment HD",
+      "category": "Serials",
+      "type": "Paid",
+      "link": "https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8",
+      "id": "OsxO8XixIv8"
+    },
+    {
+      "name": "Sony Sab HD",
+      "category": "Serials",
+      "type": "Paid",
+      "link": "https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8",
+      "id": "QzK9v_Ikthg"
+    },
+    {
+      "name": "Sony Max SD",
+      "type": "Paid",
+      "link": "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s.m3u8",
+      "id": "SmDoEGnGEbs"
+    },
+    {
+      "name": "Sony Max HD",
+      "link": "https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k.m3u8",
+      "id": "mHzRw5WwZvI"
+    },
+    {
+      "name": "Star Bharat",
+      "category": "Serials",
+      "link": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8",
+      "id": "u5cgVCnzOWk"
+    },
+    {
+      "name": "Star Plus",
+      "category": "Serials",
+      "type": "Paid",
+      "link": "https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8",
+      "id": "ygo1IOJOVQE"
+    },
+    {
+      "name": "Zee TV",
+      "category": "Serials",
+      "link": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/52.m3u8",
+      "id": "WVbuyRXB_6E"
+    },
+    {
+      "name": "All time Movies",
+      "link": "https://samitaorigin.tangotv.in/ALLTIMEMOVIES/SAMITAORIGIN/index.m3u8",
+      "id": "4LbSgWGcKHc"
+    },
+    {
+      "name": "Bollywood Classic",
+      "link": "https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8",
+      "id": "SqKCJ466ZIQ"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

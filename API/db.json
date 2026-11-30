@@ -7170,6 +7170,12 @@
       "type": "Free",
       "link": "https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8",
       "id": "9MBMNLXwsg8"
+    },
+    {
+      "name": "Zee action",
+      "type": "Paid",
+      "link": "https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w.m3u8",
+      "id": "pJ6MSUG8Tys"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
