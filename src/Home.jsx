@@ -552,6 +552,38 @@ useEffect(() => {
     window.removeEventListener("scroll", handleScroll);
   };
 }, []);
+
+
+useEffect(() => {
+  function handleKeyDown(event) {
+    if (
+      event.key === "ArrowLeft" ||
+      event.key === "MediaTrackPrevious"
+    ) {
+      document.getElementById("prevBtn")?.click();
+      document.getElementById('prevBtn').focus();
+    } else if (
+      event.key === "ArrowRight" ||
+      event.key === "MediaTrackNext"
+    ) {
+      document.getElementById("nextBtn")?.click();
+      document.getElementById('nextBtn').focus();
+    }
+    else if(
+         event.key === "space"
+    ){
+        document.getElementById("pausePlay")?.click();
+        document.getElementById('pausePlay').focus();
+    }
+  }
+
+  document.addEventListener("keydown", handleKeyDown);
+
+  // Remove listener when component unmounts
+  return () => {
+    document.removeEventListener("keydown", handleKeyDown);
+  };
+}, ["#nextBtn","#nextBtn"]);
     
 
 
@@ -609,6 +641,14 @@ useEffect(() => {
                         </video> */}
                         
                         <video src={videoData} controls autoPlay poster={'./poster.png'} height={'800px'}  width="auto" ref={videoref}>
+                        {/* onCanPlay= {Swal.fire({
+                         title: "Success!",
+                              text: "Loaded successfully!",
+                              icon: "success",
+                              showConfirmButton:false,
+                              timer:2000,
+                              theme:'auto'
+                        })} */}
                         </video>
 
                         
@@ -618,10 +658,10 @@ useEffect(() => {
                         <h2 style={{ margin: '1px' }}>{chName?chName:'Testing'} |  <span>CH-{indexVal+1}</span> <span>                                       
                              <button style={{ cursor:"pointer",height:'20px',width:'20px', backgroundColor:'transparent', border:'none'}} onClick={()=>copyPath(videoData)} > <img src={'./public/copy.jpg'} alt="copy" style={{ cursor:"pointer",height:'25px',width:'25px', marginTop:'20px'}} title="copy" /> </button></span> </h2> 
 <div>
-                            <button accessKey="j" onClick={prevPlay}><img src="./public/prev.png" alt="" title="Previous Play"/></button>
-                            <button accessKey="k" onClick={pausePlay}>{playControl ? <img src="./public/play.png" alt="no image" title="Pause/Play"  /> : <img src="./public/pause.png" alt="" />}</button>
+                            <button accessKey="j" id="prevBtn" onClick={prevPlay}><img src="./public/prev.png" alt="" title="Previous Play"/></button>
+                            <button accessKey="k" id="pausePlay" onClick={pausePlay}>{playControl ? <img src="./public/play.png" alt="no image" title="Pause/Play"  /> : <img src="./public/pause.png" alt="" />}</button>
 
-                            <button accessKey="l" onClick={nextPlay}><img src="./public/nextplay.png" alt="" title="Play Next" /></button>
+                            <button accessKey="l" id="nextBtn" onClick={nextPlay}><img src="./public/nextplay.png" alt="" title="Play Next" /></button>
 
                         </div>
                     </div>
@@ -674,7 +714,7 @@ useEffect(() => {
                                         
                                         <img className="bannerimg"src={data.logo || defImage} alt="" onError={(e) => {e.target.src = defImage;}} height="100px" width="100px" />
                             }
-                                        <h2 key={index}> {data.name.length>16?data.name.slice(0,16)+"...":data.name}</h2>
+                                        <h2 key={index}> {data.name ? data.name.length>16?data.name.slice(0,16)+"...":data.name : 'noname'}</h2>
                                         <h1 >Category :{data.category}</h1>
                                         <h1 >Type:{data.type}</h1>
                                         <button style={{ cursor:"pointer",backgroundColor:"transparent",border:"none"}}  onClick={()=>copyPath(data.link)} > <img src={'./public/copy.jpg'} alt="copy" height="18px" width="18px" title="copy link" /> </button>|

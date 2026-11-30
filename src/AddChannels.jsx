@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react"
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
+
 
 export default function AddChannels(){
 
@@ -8,10 +9,12 @@ export default function AddChannels(){
     const[category,setCategory]=useState();
     const[type,setType]=useState();
     const[link,setLink]=useState();
-        const [url,setUrl] = useState(localStorage.getItem('paths'));
+
+//   let navigates = useNavigate
+        // const [url,setUrl] = useState(localStorage.getItem('paths'));
 
     async function addData(){
-        // const url = "http://localhost:3000/channels"
+        const url = "http://localhost:3000/channels"
         let response = await fetch(url,{
             method:'post',
             body:JSON.stringify({name,logo,category,type,link})
@@ -20,10 +23,11 @@ export default function AddChannels(){
         // response = await response.JSON();
         if(response.ok){
             await alert('Add Successfully');
+            // navigates('/addchannels')
         }
     }
     useEffect(()=>{
-        setUrl(localStorage.getItem('paths'));
+        // setUrl(localStorage.getItem('paths'));
 
     },[])
     return(

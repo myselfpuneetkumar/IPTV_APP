@@ -161,7 +161,7 @@ if(theme=='pinkish'){
     
   }
 else if(theme=='light'){
- root.style.backgroundImage = "linear-gradient(yellow,white)";
+ root.style.backgroundImage = "linear-gradient(white,yellowgreen)";
 
   
     // document.getElementById('#root').style.backgroundColor = 'green'
@@ -279,7 +279,7 @@ const showPopup = ()=>{
 </option>
 <option value="http://localhost:3000/channels">local</option>
 {/* <option value="http://192.168.17.30:3000/channels">localnew</option> */}
-<option value="http://192.168.97.30:3000/channels">localnew</option>
+{/* <option value="http://192.168.166.30:3000/channels">localnew</option> */}
 </select>
 {/* <h2>or</h2> */}
 {/* <input style={{width:'250px'}} type="password" value={passcode} maxLength={6} placeholder="Enter Name" onChange={(e)=>setPasscode(e.target.value)}/><span style={{display:'inline'}}><button onClick={()=>checkPasscode} style={{width:'50px'}}>set</button></span> */}

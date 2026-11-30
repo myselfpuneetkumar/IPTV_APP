@@ -758,6 +758,7 @@ export default function Modify() {
     const navigate = useNavigate();
 
     const url = "http://localhost:3000/channels/";
+    // const url = "http://192.168.166.30:3000/channels";
     // const url = "http://localhost:3000/channels/";
     // const url = "http://192.168.17.30:3000/channels";
     // const url = "https://steady-cheesecake-20992f.netlify.app/.netlify/functions/channels";
@@ -1052,6 +1053,7 @@ export default function Modify() {
                                 </td>
                                 <td>{data.category}</td>
 
+                                {/* <td style={{color:data.link==data.link?'yellow':'green'}}> */}
                                 <td>
                                     {data.link.length>50?data.link.slice(0,50)+"...":data.link}
                                 </td>

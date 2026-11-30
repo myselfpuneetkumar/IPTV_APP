@@ -59,6 +59,26 @@ export default function WhatsNew(){
            Fix the Extra font,Tracking the current Channel with now play image(gif) <br /> 
            more Categories are Added
             </p>
+            <h3>Live IPTV V2.0.7</h3>
+            <p>Released on 22 November 2026 <br />
+           Fix the Extra font, <br /> 
+           more Categories are Added
+            </p>
+            <h3>Live IPTV V2.0.8</h3>
+            <p>Released on 27 November 2026 <br />
+           Fix the Extra font,Fix Object-fill for video layout <br /> 
+           Fix Layout for the Category Tabs
+           <br />
+           Splash Image On Home Screen <br />
+           Version Fix on PWA 
+            </p>
+            <h3>Live IPTV V2.0.9</h3>
+            <p>Released on 30 November 2026 <br />
+           Fix the layout,header and video resolutions<br /> 
+           Fix category tags,
+           <br />
+        new Channels and Categories Added & Fix bugs.
+            </p>
 
 
 

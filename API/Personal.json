@@ -1,20 +1,6 @@
 {
   "channels": [
     {
-      "name": "pogo",
-      "category": "Kids",
-      "link": "google",
-      "logo": "png",
-      "type": "paid",
-      "id": "_NWleSItYz4"
-    },
-    {
-      "name": "SkyNet",
-      "category": "Movies",
-      "link": "http://103.151.60.162:2122/play/a025/index.m3u8",
-      "id": "B-GfW2FB98I"
-    },
-    {
       "name": "Colors HD",
       "category": "Serials",
       "type": "Paid",
@@ -22,131 +8,10 @@
       "id": "VTWmewZPUS4"
     },
     {
-      "name": "Zee Cinema HD",
-      "category": "Movies",
-      "type": "Paid",
-      "link": "http://103.151.60.162:2122/play/a012/index.m3u8?hls",
-      "id": "b6qfhsSBj-I"
-    },
-    {
-      "name": "Sony Max HD",
-      "type": "Paid",
-      "link": "http://103.151.60.162:2122/play/a014/index.m3u8?hls",
-      "id": "vfN1qvEWm6U",
-      "category": "Movies"
-    },
-    {
-      "name": "Sony Entertainment HD",
-      "category": "Serials",
-      "type": "Paid",
-      "link": "http://103.151.60.162:2122/play/a015/index.m3u8?hls",
-      "id": "cG7wuRo5HoE"
-    },
-    {
-      "name": "Disney jr",
-      "category": "Cartoon",
-      "link": "http://103.151.60.162:2122/play/a016/index.m3u8?hls",
-      "id": "tNykTsouSIw"
-    },
-    {
-      "name": "Nickelodeon",
-      "category": "Kids",
-      "link": "http://103.151.60.162:2122/play/a017/index.m3u8?hls",
-      "id": "7XuBP4aiug0"
-    },
-    {
-      "name": "Sony Pix",
-      "link": "http://103.151.60.162:2122/play/a01d/index.m3u8?hls",
-      "id": "aFmHFvCUlRA",
-      "category": "Entertainment"
-    },
-    {
-      "name": "Pogo",
-      "category": "Kids",
-      "link": "http://103.151.60.162:2122/play/a01e/index.m3u8?hls",
-      "id": "3om9Jzti4u0"
-    },
-    {
       "name": "Wild HD",
       "category": "Education",
       "link": "http://103.151.60.162:2122/play/a01f/index.m3u8?hls",
       "id": "F0nO4PjkS7U"
-    },
-    {
-      "name": "Discovery Science",
-      "category": "Education",
-      "link": "http://103.151.60.162:2122/play/a01j/index.m3u8?hls",
-      "id": "hf2UdeKcLf4"
-    },
-    {
-      "name": "Animal Planet",
-      "category": "Education",
-      "link": "http://103.151.60.162:2122/play/a01l/index.m3u8?hls",
-      "id": "-Y4b3O8fLxI"
-    },
-    {
-      "name": "Sony Sab HD",
-      "category": "Serials",
-      "type": "Paid",
-      "link": "http://103.151.60.162:2122/play/a01q/index.m3u8?hls",
-      "id": "k51uMwMlAi4"
-    },
-    {
-      "name": "Zee Tv",
-      "category": "Serials",
-      "link": "http://103.151.60.162:2122/play/a01u/index.m3u8?hls",
-      "id": "4VCFyK_1SqY"
-    },
-    {
-      "name": "Star Gold2 HD",
-      "type": "Paid",
-      "link": "http://103.151.60.162:2122/play/a01v/index.m3u8?hls",
-      "id": "Tybbjqm_YDQ",
-      "category": "Movies"
-    },
-    {
-      "name": "Animal Planet",
-      "category": "Education",
-      "link": "https://drk6xq0vhn.gpcdn.net/live/animal_planet_hd_abr/index.m3u8",
-      "id": "DcsfbonOcO8"
-    },
-    {
-      "name": "Discovery kids",
-      "category": "Kids",
-      "link": "https://drk6xq0vhn.gpcdn.net/live/discovery_kids_abr/index.m3u8",
-      "id": "8yvmB2hBRl4"
-    },
-    {
-      "name": "Epic Parivar (576p)",
-      "logo": "",
-      "category": "",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a01p/index.m3u8?hls",
-      "id": "nFo2i84gE5A"
-    },
-    {
-      "name": "Star Gold HD (1080p)",
-      "logo": "",
-      "category": "Movies",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a01n/index.m3u8?hls",
-      "id": "jC0fEm9tOkI"
-    },
-    {
-      "name": "National Geographic HD (1080p)",
-      "logo": "",
-      "category": "Education",
-      "type": "Free",
-      "link": "http://103.185.24.134:3001/NATGEO-HD/index.m3u8",
-      "id": "5wVWfKSFmBE"
-    },
-    {
-      "name": "Star Gold HD (1080p)",
-      "logo": "",
-      "category": "Movies",
-      "type": "Free",
-      "link": "http://103.185.24.134:3001/Star-Gold/index.m3u8",
-      "id": "d8GVCeoVHXw"
     },
     {
       "name": "Food Food (576p)",
@@ -171,14 +36,6 @@
       "type": "Free",
       "link": "https://cdn.pishow.tv/ott/live/1613/master.m3u8",
       "id": "wIDKmIjMBFs"
-    },
-    {
-      "name": "&TV International (1080p)",
-      "logo": "",
-      "category": "Serial",
-      "type": "Free",
-      "link": "https://amg01117-amg01117c1-amgplt0029.playout.now3.amagi.tv/playlist/amg01117-amg01117c1-amgplt0029/playlist.m3u8",
-      "id": "Mf-XJVSirJs"
     },
     {
       "name": "Balle Balle HD (720p)",
@@ -373,14 +230,6 @@
       "id": "XpnkAwZ9x-I"
     },
     {
-      "name": "Total Bhakti (1080p)",
-      "logo": "",
-      "category": "Devotional",
-      "type": "Free",
-      "link": "https://d34z4embz0hjf6.cloudfront.net/out/v1/d55b3323a9f142638f897378f0b526fe/index.m3u8",
-      "id": "do8_ZL3s0-s"
-    },
-    {
       "name": "WOW Kidz (720p)",
       "logo": "",
       "category": "Kids",
@@ -395,14 +244,6 @@
       "type": "Free",
       "link": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8",
       "id": "wiZuH4Laq2s"
-    },
-    {
-      "name": "YRF Music (1080p)",
-      "logo": "",
-      "category": "Music",
-      "type": "Free",
-      "link": "https://d14c63magvk61v.cloudfront.net/strm/channels/yrfmusic/master.m3u8",
-      "id": "zffzmW6_t-A"
     },
     {
       "name": "Zee Cine Classic (1080p)",
@@ -573,14 +414,6 @@
       "id": "Nqbf50EQd54"
     },
     {
-      "name": "Goldmines Movies (576p)",
-      "logo": "",
-      "category": "Movies",
-      "type": "Free",
-      "link": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
-      "id": "jPup_8mWaDw"
-    },
-    {
       "name": "Goldmines Bollywood (576p)",
       "logo": "",
       "category": "Movies",
@@ -621,22 +454,6 @@
       "id": "O86ZY6GnS6I"
     },
     {
-      "name": "WOW Kidz (720p)",
-      "logo": "",
-      "category": "Kids",
-      "type": "Free",
-      "link": "https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
-      "id": "c7ms427bOso"
-    },
-    {
-      "name": "Deewana HD (540p)",
-      "logo": "",
-      "category": "Music",
-      "type": "Free",
-      "link": "https://live20.bozztv.com/giatvplayout7/giatv-209592/index.m3u8",
-      "id": "oFSabwKeeuk"
-    },
-    {
       "name": "Epic Bhojpuri Digital (1080p)",
       "logo": "",
       "category": "Movies",
@@ -645,76 +462,12 @@
       "id": "K6GB6hLar0I"
     },
     {
-      "name": "Sonic (576p)",
-      "logo": "",
-      "category": "Kids",
-      "type": "Free",
-      "link": "http://103.185.24.134:3001/SONIC/index.m3u8",
-      "id": "17SYsJdSlhE"
-    },
-    {
-      "name": "Nick Jr. (576p)",
-      "logo": "",
-      "category": "Kids",
-      "type": "Free",
-      "link": "http://103.185.24.134:3001/NICK-JR/index.m3u8",
-      "id": "whGt_KRX8Bs"
-    },
-    {
-      "name": "Hungama TV (576p)",
-      "logo": "",
-      "category": "Kids",
-      "type": "Free",
-      "link": "http://103.185.24.134:3001/HUNGAMA/index.m3u8",
-      "id": "OFA_tTEDkjg"
-    },
-    {
-      "name": "Super Hungama (576p)",
-      "logo": "",
-      "category": "Kids",
-      "type": "Free",
-      "link": "http://103.185.24.134:3001/SUPER-HUNGAMA/index.m3u8",
-      "id": "n6J2G5rmkKM"
-    },
-    {
-      "name": "Sony Yay! (576p)",
-      "logo": "",
-      "category": "Kids",
-      "type": "Free",
-      "link": "http://103.165.93.31:8095/sonyYay/index.m3u8",
-      "id": "oJSuzXwainA"
-    },
-    {
-      "name": "Sony Pal (576p)",
-      "logo": "",
-      "category": "Serial",
-      "type": "Free",
-      "link": "http://59.103.38.46:8000/play/a0ac/index.m3u8",
-      "id": "4-8auf4EK3c"
-    },
-    {
-      "name": "&TV HD (1080p)",
-      "logo": "",
-      "category": "Serial",
-      "type": "Free",
-      "link": "http://202.70.146.135:8000/play/a06c/index.m3u8",
-      "id": "b7KxwFuLhwE"
-    },
-    {
       "name": "The Jungle Book (1080p)",
       "logo": "",
       "category": "Kids",
       "type": "Free",
       "link": "https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8",
       "id": "JVgC9LgFvRg"
-    },
-    {
-      "name": "Nick Jr. (576p)",
-      "logo": "",
-      "category": "Kids",
-      "type": "Free",
-      "link": "http://202.70.146.135:8000/play/a02n/index.m3u8",
-      "id": "kaS3aDxCmvo"
     },
     {
       "name": "Goldmines Action (576p)",
@@ -789,14 +542,6 @@
       "id": "3VYqMuDYTi4"
     },
     {
-      "name": "Mastiii (576p)",
-      "logo": "",
-      "category": "Music",
-      "type": "Free",
-      "link": "https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8",
-      "id": "RLNomLxg4ss"
-    },
-    {
       "name": "The Movie Club (1080p)",
       "logo": "",
       "category": "Movies",
@@ -811,14 +556,6 @@
       "type": "Free",
       "link": "https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8",
       "id": "bYW7iyVXT_w"
-    },
-    {
-      "name": "Mastiii (576p) [Geo-blocked]",
-      "logo": "",
-      "category": "Music",
-      "type": "Free",
-      "link": "https://tvsen3.aynaott.com/er7jmpVF/index.m3u8",
-      "id": "MU08Ged7PLk"
     },
     {
       "name": "Q TV (576p) [Geo-blocked]",
@@ -885,102 +622,6 @@
       "id": "PQL91FKnChE"
     },
     {
-      "name": "Star Movies HD (1080p)",
-      "logo": "",
-      "category": "Movies",
-      "type": "Free",
-      "link": "http://103.185.24.134:3001/Star-Movies/index.m3u8",
-      "id": "XFHN0U2rRDE"
-    },
-    {
-      "name": "StarPlus HD (1080p)",
-      "logo": "",
-      "category": "Serial",
-      "type": "Free",
-      "link": "http://103.185.24.134:3001/Star-Plus/index.m3u8",
-      "id": "MkY5Eyt77_k"
-    },
-    {
-      "name": "National Geographic HD (1080p)",
-      "logo": "",
-      "category": "Education",
-      "type": "Free",
-      "link": "http://103.185.24.134:3001/NATGEO-HD/index.m3u8",
-      "id": "nTvZR1yr_gw"
-    },
-    {
-      "name": "National Geographic Wild HD (1080p)",
-      "logo": "",
-      "category": "Education",
-      "type": "Free",
-      "link": "http://103.185.24.134:3001/NATGEO-WILD-HD/index.m3u8",
-      "id": "xG4TPTaOw-Q"
-    },
-    {
-      "name": "Sony Max HD (1080p)",
-      "logo": "",
-      "category": "Movies",
-      "type": "Free",
-      "link": "http://103.185.24.134:3001/SonyMAX/index.m3u8",
-      "id": "BSDehwKB3ro"
-    },
-    {
-      "name": "Sony Sports Ten 1 HD (1080p)",
-      "logo": "",
-      "category": "Sports",
-      "type": "Free",
-      "link": "http://103.185.24.134:3001/SonyTenSports1/index.m3u8",
-      "id": "SDhN_0bYDa4"
-    },
-    {
-      "name": "Sony BBC Earth HD (1080p)",
-      "logo": "",
-      "category": "Education",
-      "type": "Free",
-      "link": "http://103.185.24.134:3001/SONY-BBC/index.m3u8",
-      "id": "dMsx0UT2X7A"
-    },
-    {
-      "name": "&TV (576p)",
-      "logo": "",
-      "category": "Serial",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a020/index.m3u8?hls",
-      "id": "XoU5VtLlifQ"
-    },
-    {
-      "name": "Colors HD (1080p)",
-      "logo": "",
-      "category": "Serial",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a02q/index.m3u8?hls",
-      "id": "wrvm0Al9Xv0"
-    },
-    {
-      "name": "Colors Infinity HD (1080p)",
-      "logo": "",
-      "category": "Serial",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a02r/index.m3u8?hls",
-      "id": "Q0-YTGPkPmU"
-    },
-    {
-      "name": "Disney Junior (576p)",
-      "logo": "",
-      "category": "Kids",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a016/index.m3u8?hls",
-      "id": "YNonQxfiquo"
-    },
-    {
-      "name": "History TV18 (576p)",
-      "logo": "",
-      "category": "Education",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a00y/index.m3u8?hls",
-      "id": "Suq4VbDJicw"
-    },
-    {
       "name": "National Geographic Wild HD (1080p)",
       "logo": "",
       "category": "Education",
@@ -989,164 +630,12 @@
       "id": "cSsEKUNhuyo"
     },
     {
-      "name": "Sony Entertainment Television (576p)",
-      "logo": "",
-      "category": "Serial",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a015/index.m3u8?hls",
-      "id": "3Hkq8RzrS3o"
-    },
-    {
-      "name": "Star Movies HD (1080p)",
-      "logo": "",
-      "category": "Movies",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a02k/index.m3u8?hls",
-      "id": "aqb0ew88yO0"
-    },
-    {
-      "name": "Sonic (576p)",
-      "logo": "",
-      "category": "Kids",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a02v/index.m3u8?hls",
-      "id": "usqkMZLnnGg"
-    },
-    {
-      "name": "Sony Pix HD (1080p)",
-      "logo": "",
-      "category": "Entertainment",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a01d/index.m3u8?hls",
-      "id": "RwF8IYSWf7E"
-    },
-    {
-      "name": "Sony SAB (576p)",
-      "logo": "",
-      "category": "Serial",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a01q/index.m3u8?hls",
-      "id": "auUQJgYI-hg"
-    },
-    {
-      "name": "Zee Cinema HD (1080p)",
-      "logo": "",
-      "category": "Movies",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a024/index.m3u8?hls",
-      "id": "v6GFwttn_bM"
-    },
-    {
-      "name": "Sony Max HD (1080p)",
-      "logo": "",
-      "category": "Movies",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a014/index.m3u8?hls",
-      "id": "eaFzZQwuIn0"
-    },
-    {
-      "name": "Star Sports 2 (576p)",
-      "logo": "",
-      "category": "Sports",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a00v/index.m3u8?hls",
-      "id": "kNagcAid_Tc"
-    },
-    {
-      "name": "Star Sports 3 (576p)",
-      "logo": "",
-      "category": "Sports",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a029/index.m3u8?hls",
-      "id": "gVggugPSGPY"
-    },
-    {
-      "name": "Star Gold 2 HD (1080p)",
-      "logo": "",
-      "category": "Movies",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a01v/index.m3u8?hls",
-      "id": "oOU3Mi2S5yY"
-    },
-    {
-      "name": "Star Sports Select 1 HD (1080p)",
-      "logo": "",
-      "category": "Sports",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a026/index.m3u8?hls",
-      "id": "cnWWXbfuqXM"
-    },
-    {
-      "name": "Star Sports Select 2 HD (1080p)",
-      "logo": "",
-      "category": "Sports",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a027/index.m3u8?hls",
-      "id": "c_fYduL0QoY"
-    },
-    {
-      "name": "Superhitz (576p)",
-      "logo": "",
-      "category": "Movies",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a02f/index.m3u8",
-      "id": "6TDWVXYyS-E"
-    },
-    {
       "name": "Travelxp HD (1080p)",
       "logo": "",
       "category": "Education",
       "type": "Free",
       "link": "http://103.151.60.162:2122/play/a01s/index.m3u8?hls",
       "id": "FQUSiMTGL7A"
-    },
-    {
-      "name": "Zee Cinema HD (1080p)",
-      "logo": "",
-      "category": "Movies",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a012/index.m3u8?hls",
-      "id": "hNu0UxM8IY4"
-    },
-    {
-      "name": "Nick Jr. (576p)",
-      "logo": "",
-      "category": "Kids",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a00s/index.m3u8?hls",
-      "id": "QuPqw4I3JNo"
-    },
-    {
-      "name": "Sony Sports Ten 1 (576p)",
-      "logo": "",
-      "category": "Sports",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a01c/index.m3u8?hls",
-      "id": "yZ3w4-1ZqUg"
-    },
-    {
-      "name": "Sony Sports Ten 2 (576p)",
-      "logo": "",
-      "category": "Sports",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a01b/index.m3u8?hls",
-      "id": "Z2sdvmR0ME4"
-    },
-    {
-      "name": "Sony Sports Ten 3 Hindi (576p)",
-      "logo": "",
-      "category": "Sports",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a01t/index.m3u8?hls",
-      "id": "gojNLnn07_0"
-    },
-    {
-      "name": "Sony Sports Ten 5 (576p)",
-      "logo": "",
-      "category": "Sports",
-      "type": "Free",
-      "link": "http://103.151.60.162:2122/play/a028/index.m3u8?hls",
-      "id": "i-xcqgJq6Tc"
     },
     {
       "name": "Zoom Nepal (720p)",
@@ -1165,121 +654,129 @@
       "id": "9zMAtW6E1Lg"
     },
     {
-      "name": "Cartoon Network (720p)",
-      "logo": "",
-      "category": "Kids",
-      "type": "Free",
-      "link": "https://drk6xq0vhn.gpcdn.net/live/cn_sd_abr/index.m3u8",
-      "id": "rTduWF9XDF8"
-    },
-    {
-      "name": "Cartoon Network HD+ (720p)",
-      "logo": "",
-      "category": "Cartoon",
-      "type": "Free",
-      "link": "https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8",
-      "id": "6IJpLoT1HyQ"
-    },
-    {
-      "name": "Discovery Kids (720p)",
-      "logo": "",
-      "category": "Kids",
-      "type": "Free",
-      "link": "https://drk6xq0vhn.gpcdn.net/live/discovery_kids_abr/index.m3u8",
-      "id": "ynKyAec-Ln0"
-    },
-    {
-      "name": "Animal Planet HD (720p)",
-      "logo": "",
-      "category": "Education",
-      "type": "Free",
-      "link": "https://drk6xq0vhn.gpcdn.net/live/animal_planet_hd_abr/index.m3u8",
-      "id": "RvlJVokf9eE"
-    },
-    {
-      "name": "Discovery Channel (720p)",
-      "logo": "",
-      "category": "Education",
-      "type": "Free",
-      "link": "https://drk6xq0vhn.gpcdn.net/live/discovery_sd_abr/index.m3u8",
-      "id": "kqIEZfTqlqk"
-    },
-    {
-      "name": "Discovery Science (720p)",
-      "logo": "",
-      "category": "Education",
-      "type": "Free",
-      "link": "https://drk6xq0vhn.gpcdn.net/live/discovery_science_abr/index.m3u8",
-      "id": "yBVHKTMcABA"
-    },
-    {
-      "name": "Discovery Turbo (720p)",
-      "logo": "",
-      "category": "Education",
-      "type": "Free",
-      "link": "https://drk6xq0vhn.gpcdn.net/live/discovery_turbo_abr/index.m3u8",
-      "id": "bS1w-pbM8VI"
-    },
-    {
-      "name": "Animal Planet (720p)",
-      "logo": "",
-      "category": "Education",
-      "type": "Free",
-      "link": "https://drk6xq0vhn.gpcdn.net/live/animal_planet_sd_abr/index.m3u8",
-      "id": "azfkP6OadKc"
-    },
-    {
-      "name": "Sony SAB (720p)",
-      "logo": "",
-      "category": "Serial",
-      "type": "Free",
-      "link": "https://drk6xq0vhn.gpcdn.net/live/sub_hd_abr/index.m3u8",
-      "id": "fWSuoTVU7ps"
-    },
-    {
-      "name": "Discovery Channel HD (720p)",
-      "logo": "",
-      "category": "Education",
-      "type": "Free",
-      "link": "https://drk6xq0vhn.gpcdn.net/live/discovery_hd_abr/index.m3u8",
-      "id": "tdFwetQN0zM"
-    },
-    {
       "name": "NH Bollyflix",
+      "logo": "",
+      "type": "Free",
       "category": "Movies",
       "link": "https://d1bnb20pevkrom.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-8xs28buuqfw19/BollyFlix_IN.m3u8?ads.ads_cdn=cf&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.cdn=cf&ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.service_id=IN46000140Q&ads.ssai_vendor=SSSLIVE&pb_type=pb-8xs28buuqfw19_cloudfront",
       "id": "MKIelH44RW8"
     },
     {
-      "name": "Colors HD",
-      "category": "Serials",
-      "link": "http://103.135.253.32:8080/Color-HD/index.m3u8",
-      "id": "oT773V-rvOU"
-    },
-    {
-      "name": "Colors HD no",
-      "category": "Serials",
-      "link": "http://dvltv.cc:80/play/uxN8_xYmP3o_GFqK372_hx07P1jJU2-RGCFShsPRKq4",
-      "id": "oT773V-rvOU"
-    },
-    {
-      "name": "Colors Rishtey",
-      "category": "Serials",
-      "link": "http://103.172.29.30:9991/stream/channelid/1367268710",
-      "id": "oT773V-rvOU"
-    },
-    {
-      "name": "&pictures",
-      "category": "Serials",
-      "link": "http://neorcqds.top:8080/4241763327415375/f206ced7f9fb/53371",
-      "id": "oT773V-rvOU"
-    }
-    ,
-    {
       "name": "colors cineplex superhit",
+      "logo": "",
+      "type": "Free",
       "category": "Serials",
       "link": "http://live.balajibroadband.com:3500/live/1450.m3u8",
       "id": "oT773V-rvOU"
+    },
+    {
+      "name": "Pogo",
+      "logo": "",
+      "type": "Free",
+      "category": "Kids",
+      "link": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/56.m3u8",
+      "id": "9raCAbE1z3s"
+    },
+    {
+      "name": "car",
+      "category": "Kids",
+      "type": "Paid",
+      "link": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/57.m3u8",
+      "id": "SHjHGIsWeyA"
+    },
+    {
+      "name": "Sony Pal",
+      "logo": "",
+      "type": "Free",
+      "category": "Kids",
+      "link": "http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass",
+      "id": "NzmENmiNXm0"
+    },
+    {
+      "name": "&pictures",
+      "category": "Movies",
+      "type": "Paid",
+      "link": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/51.m3u8",
+      "id": "JnepPui8j-0"
+    },
+    {
+      "name": "Sony Entertainment HD",
+      "logo": "",
+      "type": "Free",
+      "category": "Kids",
+      "link": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/50.m3u8",
+      "id": "vXgUesDHDew"
+    },
+    {
+      "name": "Star Plus",
+      "logo": "",
+      "type": "Free",
+      "category": "Kids",
+      "link": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/53.m3u8",
+      "id": "ZI_uGzkqS3I"
+    },
+    {
+      "name": "Cricbuzz",
+      "category": "Sports",
+      "logo": "",
+      "type": "Free",
+      "link": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8",
+      "id": "3PyRTb3zjWo"
+    },
+    {
+      "name": "Sony Yay",
+      "logo": "",
+      "type": "Free",
+      "category": "Kids",
+      "link": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/23.m3u8",
+      "id": "CulNiSIIud4"
+    },
+    {
+      "name": "Zee Cinema",
+      "category": "Movies",
+      "type": "Paid",
+      "link": "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8",
+      "id": "XoDFz0y7clQ"
+    },
+    {
+      "name": "Zee Cinema HD",
+      "category": "Movies",
+      "type": "Paid",
+      "link": "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8",
+      "id": "s_I1-8Bw3pU"
+    },
+    {
+      "name": "Sony Max HD",
+      "type": "Paid",
+      "link": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/50.m3u8",
+      "id": "WIJuhCMBJSg",
+      "category": "Movies"
+    },
+    {
+      "name": "Sony Max SD",
+      "category": "Movies",
+      "type": "Paid",
+      "link": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/50.m3u8",
+      "id": "haQ6NZSFaNY"
+    },
+    {
+      "name": "&TV",
+      "category": "Serials",
+      "type": "Paid",
+      "link": "https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8",
+      "id": "gdJb4-kMm2k"
+    },
+    {
+      "name": "&pictures",
+      "category": "Movies",
+      "type": "Paid",
+      "link": "http://live.ftpbdlive.com:8080/auth/HEHCD6nfVastkbI5auVnAqLWK-3rtNp8LWR51gooe6qcIT1trrVDABPkHEEFLVYznOItO97yM-Ha0CXwbKxbIZUc1_SSggUJlC3iKBapmXZmnPdOO-D7FnZJSY_VnT8D9zb2BPfi_UGD-38CdLCqO6V2iOM9RuHz5E1h7jVtA6bn2wqRQMR5hA1CNmt2VoZOtUosNPAXvbbVnpAXYpuDeGtX_7H9NOs6DLOZwXZunGPDBPZPo-x2wRwwS6zKYtA9KphbdYdtLKjiZh1k_Df33mdOerqcKhCEZ1YuZsABzKi3qi3GdseSIPdro3Y5O-kvQQRrOyWZpizWvfpZVyRsdK6hlmTYTNlSNS6OfMmn5tKmNgzTeqe7khCR7zYoRXmQ4VDz6Wj6ZsGpo--8cCN1Wl1QDoYFMiZNbIqo-KqXvhXMb7BulLsUXJSFy9MEfsE5COtYyqGxW0LXF38DKZI72sJj_KcFeaFpJ0vpJLKS0Wb5tZ0KpBI1daHfHieeuNHCUuLELGdILDPsuiXlZu4f2bUkhu5WjTLrpeSoRNBumqGXW6HingHyYOcmCKm4KbnY9Eb_VGzTDBfm6UhRE5nxj8Lm2QSTA4NE_5zol9oL1_E",
+      "id": "U-z96Sac2bY"
+    },
+    {
+      "name": "NH Bollyflix",
+      "link": "https://d1bnb20pevkrom.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-8xs28buuqfw19/BollyFlix_IN.m3u8?ads.ads_cdn=cf&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.cdn=cf&ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.service_id=IN46000140Q&ads.ssai_vendor=SSSLIVE&pb_type=pb-8xs28buuqfw19_cloudfront",
+      "id": "psgnMDQhfcM"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

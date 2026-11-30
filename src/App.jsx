@@ -9,11 +9,23 @@ import RoutesPath from './Routes'
 import Footer from './Footer'
 import Swal from 'sweetalert2'
 
-function App() {
+import SplashScreen from "./SplashScreen";
 
+function App() {
+  
+  
+  const [isOnline, setIsOnline] = useState(navigator.onLine);
+  const [showSplash, setShowSplash] = useState(true);
+
+useEffect(() => {
+  const timer = setTimeout(() => {
+    setShowSplash(false);
+  }, 2000);
+
+  return () => clearTimeout(timer);
+}, []);
 
  
-  const [isOnline, setIsOnline] = useState(navigator.onLine);
 
 
   useEffect(() => {
@@ -32,30 +44,23 @@ function App() {
   }, []);
 
   return (
-  <div >
-    {/* {
-    isOnline ?Swal.fire({
-          title: "Success!",
-          text: `You are Online`,
-          icon: "success",
-          confirmButtonText: "OK",
-          // showConfirmButton:false
-        }) :Swal.fire({
-              title: "Success!",
-              text: `You are Offline`,
-              icon: "success",
-              // confirmButtonText: "OK",
-              showConfirmButton:false
-            })
-        } */}
+  <>
+     {showSplash ? (
+      <SplashScreen />
+    ) : (
+    
+      
 
 
 
    
 
     <RoutesPath />
-    {/* <Footer /> */}
-  </div>
+      
+  )
+}
+   
+  </>
   )
 }
 

@@ -323,7 +323,8 @@ hls.loadSource(proxyUrl);
       muted
       playsInline
       title="You are watching Live IPTV"
-      width="600px"
+      // width="600px"
+      
       style={{
         maxWidth: "100%",
         backgroundColor: "black",

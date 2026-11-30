@@ -64,9 +64,13 @@ html {
 
   position:sticky;
   top:70px;
+  /* display: flex;
+  flex-direction: column; */
   border-bottom: 5px double green;
-   background-color:yellow;
+ background-image: linear-gradient(violet,rgba(237, 226, 75, 0.873));
    /* background-color:rgb(215, 88, 229); */
+   justify-content: center;
+   align-items: center;
 }
 header{
   width: 100%;
@@ -329,10 +333,11 @@ form h1{
 video{
   border: 1px double rgb(128, 0, 115);
   border-radius: 6px;
-  max-height: 340px;
-  /* max-height: 40vh; */
-  height: auto;
-  /* width: 100%; */
+  /* max-height: 400px; */
+  max-height: 40vh;
+  /* height: auto; */
+  width: 100%;
+  object-fit: fill;
     
 }
 
@@ -342,7 +347,9 @@ video{
   display: flex;
   justify-content: center;
   /* align-items: center; */
-  border: 5px double violet;
+  border: 5px double ;
+  border-color:pink blue green yellow;
+  
   border-radius: 10px;
   
   margin-left: 30%;
@@ -361,6 +368,40 @@ video{
     font-size: 20px;
   }
 }
+.cardVidControls{
+  width: 600px;
+  height: 100px;  
+ 
+  /* gap: 0px; */
+   @media (min-width: 851px) {
+
+     display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 42vw;
+  /* height: 30vh; */
+  border: 5px double ;
+  border-color:pink blue green yellow;
+  
+  border-radius: 10px;
+  
+  margin-left: 28vw;
+  margin-right: 25vw;
+  flex-direction: column;
+  background-image: linear-gradient(rgb(57, 255, 18),rgba(68, 196, 239, 0.909));
+  /* background-color: black; */
+  /* position:sticky; */
+  /* max-width: 100%; */
+  /* top:70px */
+
+     
+  margin-right: 25vw;
+    font-size: 20px;
+  }
+  .vidControls video{
+  width: 400px;
+}
+}
 
 .vidControls button{
   margin: 5px;
@@ -371,7 +412,21 @@ cursor: pointer;
 /* border: 1px solid black; */
 /* border-radius: 50%; */
 }
+.cardVidControls button{
+  margin: 5px;
+  /* color: #020103; */
+  /* box-shadow: 2px 2px violet; */
+cursor: pointer;
+/* background-color: #ff005190; */
+/* border: 1px solid black; */
+/* border-radius: 50%; */
+}
 .vidControls img{
+  height: 40px;
+  width: 40px;
+}
+
+.cardVidControls img{
   height: 40px;
   width: 40px;
 }
@@ -396,6 +451,10 @@ cursor: pointer;
   /* cursor: pointer; */
   font-family: 'Times New Roman', Times, serif;
 
+}
+.cardVidControls video{
+  /* width: 60vw; */
+  height: 30vh;
 }
 
 @media (max-width:850px) {
@@ -424,6 +483,23 @@ cursor: pointer;
 }
 .vidControls video{
   width: 80vw;
+}
+.cardVidControls{
+  width: 60vw;
+  display: flex;
+  justify-content: center;
+  border: 5px double violet;
+  border-radius: 10px;
+  
+  margin-left: 22vw;
+  margin-right: 30vw;
+  flex-direction: column;
+
+  /* gap: 0px; */
+}
+.cardVidControls video{
+  width: 60vw;
+  height: 26vh;
 }
 }
 @media (max-width:700px) {
@@ -474,7 +550,26 @@ cursor: pointer;
   min-height: 200px;
   display: flex;
   justify-content: center;
-  border: 5px double violet;
+  /* border: 5px double ; */
+  border-color: black;
+  border-radius: 10px;
+  flex-wrap: wrap;
+  
+  /* margin-left: 40px; */
+  margin-right: 20px;
+  margin-left: 30px;
+  flex-direction: column;
+
+  /* gap: 0px; */
+}
+.cardVidControls{
+  width: 80vw;
+  max-width: 100%;
+  min-height: 200px;
+  display: flex;
+  justify-content: center;
+  /* border: 5px double ; */
+  border-color: black;
   border-radius: 10px;
   flex-wrap: wrap;
   
@@ -486,6 +581,11 @@ cursor: pointer;
   /* gap: 0px; */
 }
 video{
+  width: 80vw;
+  height: 25vh;
+
+}
+.cardVidControls video{
   width: 80vw;
   height: 25vh;
 
