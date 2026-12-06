@@ -843,6 +843,61 @@
       "name": "Bollywood Classic",
       "link": "https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8",
       "id": "SqKCJ466ZIQ"
+    },
+    {
+      "name": "Zee action DD FREE Dish",
+      "type": "Paid",
+      "link": " http://103.175.73.12:8080/live/270/270_0.m3u8",
+      "id": "MMtGlPsDK3c"
+    },
+    {
+      "name": "Anmol Cinema",
+      "link": "http://103.175.73.12:8080/live/271/271_0.m3u8",
+      "id": "ic8jOFLiXL0"
+    },
+    {
+      "name": "Star Sports",
+      "category": "Sports",
+      "link": "http://103.175.73.12:8080/live/151/151_0.m3u8",
+      "id": "HKwKBvwAB6o"
+    },
+    {
+      "name": "Big Magic",
+      "type": "Free",
+      "link": "http://103.175.73.12:8080/live/13/13_0.m3u8",
+      "id": "lFp80OfUx28"
+    },
+    {
+      "name": "Zee ",
+      "link": "http://103.175.73.12:8080/live/271/271_0.m3u8",
+      "id": "r2tusG2dIXY"
+    },
+    {
+      "name": "Big Magic",
+      "link": "http://103.175.73.12:8080/live/13/13_0.m3u8",
+      "id": "_0w_IK7_xfw"
+    },
+    {
+      "name": "Zee Anmol",
+      "category": "Serials",
+      "link": "http://103.175.73.12:8080/live/256/256_0.m3u8",
+      "id": "6D7k3wVPZUU"
+    },
+    {
+      "name": "Anmol Cinema2",
+      "category": "Movies",
+      "link": "http://103.175.73.12:8080/live/257/257_0.m3u8",
+      "id": "oWxTN1cuYog"
+    },
+    {
+      "name": "Zee Biscope",
+      "link": "http://103.175.73.12:8080/live/347/347_0.m3u8",
+      "id": "IqF6BfK54YA"
+    },
+    {
+      "name": "Shemaroo Josh",
+      "link": "http://103.175.73.12:8080/live/362/362_0.m3u8",
+      "id": "tsJe4VXlhNY"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

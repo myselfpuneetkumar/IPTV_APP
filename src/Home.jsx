@@ -5,6 +5,8 @@ import defImage from "../public/play.png"
 import Hls from "hls.js";
 import Swal from "sweetalert2";
 import 'sweetalert2/themes/bootstrap-5.css'
+import { titleText } from "@videojs/react/i18n/text/errors";
+import { GearIcon } from "@videojs/react/icons";
 
 
 
@@ -640,7 +642,20 @@ useEffect(() => {
                         {/* <video  controls autoPlay  height='800px' width="auto" ref={videoref}>
                         </video> */}
                         
-                        <video src={videoData} controls autoPlay poster={'./poster.png'} height={'800px'}  width="auto" ref={videoref}>
+                        <video src={videoData} controls   onPlay={()=>Swal.mixin({
+  toast: true,
+  position: "top",
+  showConfirmButton: false,
+  timer: 2500,
+  timerProgressBar: true,
+  didOpen: (toast) => {
+    toast.onmouseenter = Swal.stopTimer;
+    toast.onmouseleave = Swal.resumeTimer;
+  }
+}).fire({
+  icon: "success",
+  title: "Channel Loaded Successfully"
+})} autoPlay poster={'./poster.png'} height={'800px'}  width="auto" ref={videoref}>
                         {/* onCanPlay= {Swal.fire({
                          title: "Success!",
                               text: "Loaded successfully!",

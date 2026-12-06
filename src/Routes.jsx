@@ -17,6 +17,7 @@ import { useEffect, useState } from "react";
 import Hover from "./Hover";
 import ParentComponent from "./Props";
 import NotFound from "./Not-Found";
+import VidCheck from "./vidcheck";
 
 export default function RoutesPath() {
     const[url,setUrl] = useState('')
@@ -133,6 +134,7 @@ export default function RoutesPath() {
                     <Route path="/props" element={<ParentComponent />} />
                     <Route path="/video" element={<Video />} />
                     <Route path="*" element={<NotFound />} />
+                    <Route path="/vidcheck" element={<VidCheck />} />
                 </Routes>
                 <Footer version={version} />
 
