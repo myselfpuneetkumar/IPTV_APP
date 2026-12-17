@@ -898,6 +898,59 @@
       "name": "Shemaroo Josh",
       "link": "http://103.175.73.12:8080/live/362/362_0.m3u8",
       "id": "tsJe4VXlhNY"
+    },
+    {
+      "name": "Hungama Tv",
+      "category": "Kids",
+      "link": "http://maxotts.maxdigitaltv.com/x-media/C102/master.m3u8",
+      "id": "09kdERpKTEw"
+    },
+    {
+      "name": "Star Gold HD",
+      "link": "http://maxotts.maxdigitaltv.com/x-media/C103/master.m3u8",
+      "id": "QgA0fch9ypA"
+    },
+    {
+      "name": "Sony Pal",
+      "category": "Serials",
+      "link": "http://maxotts.maxdigitaltv.com/x-media/C106/master.m3u8",
+      "id": "nINQJ04LS0g"
+    },
+    {
+      "name": "Sony Max 2",
+      "type": "Free",
+      "link": "http://maxotts.maxdigitaltv.com/x-media/C111/master.m3u8",
+      "id": "2Fm1DEIIZUE"
+    },
+    {
+      "name": "cartoon network",
+      "category": "Kids",
+      "link": "http://maxotts.maxdigitaltv.com/x-media/C119/master.m3u8",
+      "id": "9paYKM3SMBI"
+    },
+    {
+      "name": "Star Gold Romance",
+      "type": "Paid",
+      "link": "http://58.147.140.106:8000/play/a0kw/index.m3u8",
+      "id": "i1kiOFPm47o"
+    },
+    {
+      "name": "Star Plus",
+      "category": "Serials",
+      "link": "http://38.96.178.205/STARPLUS/index.m3u8",
+      "id": "Zi6EyffAT8s"
+    },
+    {
+      "name": "nick jr",
+      "category": "Kids",
+      "link": "https://streaming.onnethn.com/NICK_JR/playlist.m3u8",
+      "id": "DGwfFpRS958"
+    },
+    {
+      "name": "Nickelodeon",
+      "category": "Kids",
+      "link": "http://maxotts.maxdigitaltv.com/x-media/C186/master.m3u8",
+      "id": "sVcMEnxocYQ"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
